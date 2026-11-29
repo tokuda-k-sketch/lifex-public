@@ -165,13 +165,6 @@
       "file": "flowerhome/2026-11-23-mh.html"
     },
     {
-      "slug": "kenshow",
-      "date": "2026-11-23",
-      "dateLabel": "2026年11月23日（月）",
-      "title": "モデルハウスの進み具合",
-      "file": "kenshow/2026-11-23-mh.html"
-    },
-    {
       "slug": "daiken",
       "date": "2026-11-23",
       "dateLabel": "2026年11月23日（月）",
@@ -184,13 +177,6 @@
       "dateLabel": "2026年11月23日（月）",
       "title": "モデルハウスの進み具合",
       "file": "tomoku/2026-11-23-mh.html"
-    },
-    {
-      "slug": "sirius",
-      "date": "2026-11-23",
-      "dateLabel": "2026年11月23日（月）",
-      "title": "モデルハウスの進み具合",
-      "file": "sirius/2026-11-23-mh.html"
     },
     {
       "slug": "kurume-kensetsu",
@@ -233,6 +219,20 @@
       "dateLabel": "2026年11月23日（月）",
       "title": "モデルハウスの進み具合",
       "file": "sakamoto/2026-11-23-mh.html"
+    },
+    {
+      "slug": "kenshow",
+      "date": "2026-11-23",
+      "dateLabel": "2026年11月23日（月）",
+      "title": "モデルハウスの進み具合",
+      "file": "kenshow/2026-11-23-mh.html"
+    },
+    {
+      "slug": "sirius",
+      "date": "2026-11-23",
+      "dateLabel": "2026年11月23日（月）",
+      "title": "モデルハウスの進み具合",
+      "file": "sirius/2026-11-23-mh.html"
     }
   ]
 }
