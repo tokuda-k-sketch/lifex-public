@@ -179,13 +179,6 @@
       "file": "daiken/2026-11-23-mh.html"
     },
     {
-      "slug": "sakamoto",
-      "date": "2026-11-23",
-      "dateLabel": "2026年11月23日（月）",
-      "title": "モデルハウスの進み具合",
-      "file": "sakamoto/2026-11-23-mh.html"
-    },
-    {
       "slug": "tomoku",
       "date": "2026-11-23",
       "dateLabel": "2026年11月23日（月）",
@@ -233,6 +226,13 @@
       "dateLabel": "2026年11月23日（月）",
       "title": "モデルハウスの進み具合",
       "file": "kinoshita/2026-11-23-mh.html"
+    },
+    {
+      "slug": "sakamoto",
+      "date": "2026-11-23",
+      "dateLabel": "2026年11月23日（月）",
+      "title": "モデルハウスの進み具合",
+      "file": "sakamoto/2026-11-23-mh.html"
     }
   ]
 }
