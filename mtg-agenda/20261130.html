@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>11/30 LIFEX MTG 議題</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#2b3a67;--navy-l:#eaedf5;--navy-m:#8d98bd;--greige:#f3f1ec;--ink:#1b1f24;--ink2:#4a525c;--mute:#8a929c;--line:#e3e6ea;--warn:#a1462a;--warn-l:#f8ece7}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font-family:"Noto Sans JP",sans-serif;line-height:1.7;font-size:15px}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 16px 64px}
+.back{font-size:13px;color:var(--navy)}
+header{border-bottom:2px solid var(--navy);padding:6px 0 12px;margin-bottom:8px}
+h1{font-size:25px;margin:0;line-height:1.4;color:var(--navy)}
+.sub{color:var(--ink2);font-size:13px;margin-top:4px}
+.sub a{color:var(--navy);font-weight:700}
+h2{font-size:19px;margin:44px 0 14px;color:var(--navy);display:flex;align-items:center;gap:10px;line-height:1.4}
+h2 .no{background:var(--navy);color:#fff;font-size:13px;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;flex:none}
+.lead{font-size:14px;color:var(--ink2);margin:-6px 0 14px}
+.hero{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:18px}
+.kpi{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:#fff}
+.kpi .l{font-size:12px;color:var(--ink2)}
+.kpi .n{font-size:34px;font-weight:900;line-height:1.15;color:var(--navy);font-variant-numeric:tabular-nums}
+.kpi .n small{font-size:14px;font-weight:700;margin-left:2px}
+.kpi .s{font-size:11.5px;color:var(--mute);line-height:1.5}
+.kpi.must{background:var(--navy);border-color:var(--navy)}
+.kpi.must .l,.kpi.must .s{color:#cfd6ea}.kpi.must .n{color:#fff}
+.kpi.gap .n{color:var(--warn)}
+.verdict{margin-top:12px;background:var(--warn-l);border-left:5px solid var(--warn);border-radius:8px;padding:12px 18px;font-size:15.5px;font-weight:700;line-height:1.7}
+.verdict span{display:block;font-weight:400;font-size:13.5px;color:var(--ink2);margin-top:4px}
+.note{font-size:12.5px;color:var(--ink2);margin-top:12px;padding-top:10px;border-top:1px dashed var(--line)}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums}
+th,td{padding:8px 9px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+thead th{color:var(--ink2);font-weight:500;font-size:12px;background:#fafbfc;line-height:1.4}
+tbody th{text-align:left;font-weight:500}
+td.g{font-weight:900;color:var(--navy)}
+td.w{color:var(--warn);font-weight:700}
+td small{color:var(--mute);font-size:11.5px;margin-left:2px}
+tr.mute th,tr.mute td{color:var(--mute)}
+tfoot th,tfoot td{font-weight:700;border-top:2px solid var(--navy);border-bottom:0;background:#fafbfc}
+.sep{border-left:1px solid var(--line)}
+.act{width:100%;border-collapse:collapse;font-size:13.5px}
+.act th,.act td{text-align:left;white-space:normal;vertical-align:top;padding:9px 10px}
+.act thead th{white-space:nowrap}
+.act td.no{font-weight:900;color:var(--navy);width:34px}
+.act td.wh{width:120px;font-size:12.5px}
+.act td.dt{width:92px;font-weight:700;font-size:13px}
+.cal{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.wk{border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:12.5px;line-height:1.6}
+.wk h4{margin:0 0 6px;font-size:13px;color:var(--navy)}
+.wk ul{margin:0;padding-left:1.1em}
+.wk.on{border:2px solid var(--navy)}
+.dec{display:grid;gap:10px}
+.dec .it{display:grid;grid-template-columns:36px 1fr;gap:12px;border:2px solid var(--navy);border-radius:12px;padding:12px 16px}
+.dec .it .q{font-size:15.5px;font-weight:700}
+.dec .it p{margin:4px 0 0;font-size:13.5px;color:var(--ink2)}
+.dec .n{width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-weight:900}
+.src{font-size:12px;color:var(--ink2);line-height:1.8;padding-left:1.2em}
+.grid2{display:grid;grid-template-columns:1.25fr 1fr;gap:16px}
+.card{border:1px solid var(--line);border-radius:12px;padding:16px 20px}
+.card h3{font-size:15px;margin:0 0 10px;color:var(--navy)}
+.ul{margin:0;padding-left:1.1em;font-size:13.5px;line-height:1.7}.ul li{margin-bottom:6px}
+.oad{border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:14px}
+.oad h3{margin:0 0 10px;font-size:16px;color:var(--navy);line-height:1.5;display:flex;gap:10px;align-items:baseline}
+.oad h3 .k{flex:none;font-size:12px;background:var(--navy);color:#fff;border-radius:4px;padding:1px 8px;font-weight:700}
+.oad dl{display:grid;grid-template-columns:88px 1fr;gap:6px 14px;margin:0;font-size:13.8px;line-height:1.75}
+.oad dt{font-weight:700;color:var(--ink2);font-size:12.5px;padding-top:2px}
+.oad dd{margin:0}
+.oad dt.j{color:var(--navy)}.oad dd.j{font-weight:700}
+.oad dt.r{color:var(--mute)}.oad dd.r{color:var(--ink2)}
+.fig{display:flex;gap:10px;flex-wrap:wrap;margin:4px 0 2px}
+.fig .b{border:1px solid var(--line);border-radius:8px;padding:6px 12px;background:#fafbfc;font-size:12px;color:var(--ink2);line-height:1.4}
+.fig .b b{display:block;font-size:22px;color:var(--navy);font-weight:900;font-variant-numeric:tabular-nums}
+.fig .b.w b{color:var(--warn)}
+.tag2{display:inline-block;font-size:10.5px;font-weight:700;border-radius:3px;padding:0 5px;margin-right:5px;vertical-align:1px}
+.t-chg{color:#fff;background:var(--navy)}
+@media(max-width:820px){.hero{grid-template-columns:repeat(2,1fr)}.cal{grid-template-columns:1fr 1fr}.grid2{grid-template-columns:1fr}.oad dl{grid-template-columns:1fr}.oad dt{padding-top:6px}}
+@media print{h2{break-after:avoid}.tw,.dec .it,.wk,.oad{break-inside:avoid}}
+</style></head>
+<body><div class="wrap">
+<a class="back" href="index.html">← 議題資料の一覧へ</a>
+<header>
+  <h1>11/30 LIFEX MTG<br>内定から54日目で契約。止まって見える内定13人も、段取りがつけば動く</h1>
+  <div class="sub">2026/11/30（月）8:00｜数字は LIFE X加盟店ポータル 本部用データ（11/30 06:44取得）｜<a href="20261130-point.html">要点版</a>　前回11/27に決めた打ち手が3日間でどう動いたかを、変更記録と個別MTGの記録で確かめました。</div>
+</header>
+
+<h2><span class="no">1</span>目標と現状</h2>
+<div class="hero">
+  <div class="kpi must"><div class="l">本部の目標（必達）</div><div class="n">32<small>件</small></div><div class="s">10/1〜12/31の契約</div></div>
+  <div class="kpi"><div class="l">加盟店様の目標の合計</div><div class="n">55<small>件</small></div><div class="s">20拠点が「頑張って叶える数」として設定</div></div>
+  <div class="kpi"><div class="l">いまの契約</div><div class="n">11<small>件</small></div><div class="s">10月7件・11月4件（11/29に1件）</div></div>
+  <div class="kpi gap"><div class="l">32件まで</div><div class="n">あと21<small>件</small></div><div class="s">残り32日。1週あたり4.6件が必要</div></div>
+  <div class="kpi"><div class="l">今のペースの着地</div><div class="n">15<small>〜</small>18<small>件</small></div><div class="s">11月のペースなら15件・10月並みなら18件</div></div>
+</div>
+<div class="verdict">前回から3日間で契約1件（YUNO HOME様）。それでも必要な速さは1週あたり4.4件から4.6件に上がっています。
+<span>今回の1件は、10/6に内定になった自社のお客様が11/29に契約したものです。内定から54日。「25日を超えた内定は止まっている」と見てきましたが、長い内定でも段取りがつけば契約まで進むことを示しています。残り21件のうち9件は、いまの内定13人にかかっています。</span></div>
+
+<div class="tw" style="margin-top:16px"><table>
+<thead><tr><th style="text-align:left">どこから</th><th>いまの人数</th><th>32件に<br>必要な契約</th><th class="sep" style="text-align:left">10/1〜11/29（60日間）の実績</th><th style="text-align:left">必要な速さ</th></tr></thead>
+<tbody>
+<tr><th>内定</th><td>13</td><td class="g">9</td><td class="sep" style="text-align:left">内定から契約 6件（11/27以降に1件）</td><td class="w" style="text-align:left">32日で9件＝今の約3倍</td></tr>
+<tr><th>土地／ローン事前審査</th><td>29</td><td class="g">5</td><td class="sep" style="text-align:left">土地/ローンから内定 1人、直接契約 0件。11/28に土地探し→ローン事前審査へ1人</td><td class="w" style="text-align:left">今の進み方では届かない</td></tr>
+<tr><th>面談済</th><td>99</td><td class="g">3</td><td class="sep" style="text-align:left">面談・予約から直接契約 3件</td><td style="text-align:left">今のペースの約2倍</td></tr>
+<tr><th>自社のお客様（新しく登録）</th><td>—</td><td class="g">4</td><td class="sep" style="text-align:left">登録した時点で内定・契約 7人（うち契約2件）</td><td style="text-align:left">今のペースより少し上</td></tr>
+<tr class="mute"><th>新規（Webセミナー等）</th><td>—</td><td>0</td><td class="sep" style="text-align:left">Webセミナーは1/15開始</td><td style="text-align:left">年内は見込まない</td></tr>
+</tbody>
+<tfoot><tr><th>合計</th><td></td><td>21</td><td class="sep"></td><td></td></tr></tfoot>
+</table></div>
+
+<h2><span class="no">2</span>前回（11/27）からの動き</h2>
+<div class="grid2">
+  <div class="card"><h3>数字（11/27〜11/29）</h3>
+    <ul class="ul">
+      <li><b>契約 1件</b>：YUNO HOME様。10/6に登録した自社のお客様で、登録した時点で内定、11/29に契約へ。10/1からの契約は11件になりました。</li>
+      <li><b>新しい内定 0人</b>。内定は14人から13人（契約へ1人）。</li>
+      <li><b>土地/ローンの29人</b>：土地探しからローン事前審査へ1人、長期へ1人（どちらも竹村工務店様）。内定へ進んだ方は0人。</li>
+      <li>面談に進んだ方 3人（キノシタ様2人・アパックスホーム様1人）、予約に進んだ方 3人（WITHDOM Group様2人・LIFE X KORIYAMA様1人）。</li>
+      <li>新規登録は16人（未割当3人を含む）。割り当て済みのお客様の登録は11人で、うち9人と通話がつながっています。</li>
+      <li>竹村工務店様が11/28に、手元のお客様約20人のステータスをまとめて確認・入れ直しました。</li>
+    </ul>
+  </div>
+  <div class="card"><h3>個別MTGで出たこと（11/27）</h3>
+    <ul class="ul">
+      <li><b>LPと公式ホームページのリニューアル</b>は12月中旬が目安。「全国対応」の文言はこのとき外れます（時位さん）。</li>
+      <li><b>資料請求フォームの検証</b>：入力を減らした版がまだ少し上回っているものの、差は縮まっています。母数が足りないため検証を続け、結果がそろってから変更をお伝えします。来場予約のフォームは削りすぎない方針です。</li>
+      <li>LPを見た方のうち、プラン一覧へ進む方は約1割。全社の平均を下回る会社ではここが入口の詰まりになっています。</li>
+      <li>12/23に徳田がアパックスホーム様を訪問し、初回相談のロープレを行います。</li>
+      <li>Webセミナー（1/15・1/29 金曜21:00）と、翌日に本部が仮のアポを入れてお渡しする流れを、アパックスホーム様にもご案内しました。</li>
+    </ul>
+  </div>
+</div>
+
+<h3 style="font-size:15px;color:var(--navy);margin:26px 0 10px">加盟店様別（12月末の目標が多い順）</h3>
+<div class="tw"><table>
+<thead><tr><th style="text-align:left">加盟店様</th><th>稼働開始</th><th>12月末の<br>目標</th><th>契約<br>10/1〜</th><th>差</th><th class="sep">内定</th><th>土地/<br>ローン</th><th>面談済</th><th>面談以降で<br>30日以上動きなし</th><th class="sep">11月<br>登録</th><th>11月<br>通話接続</th><th>最初の更新<br>まで（中央値）</th></tr></thead>
+<tbody>
+<tr><th>中央建設様（4店）</th><td>4月<small>8ヶ月目</small></td><td>11</td><td>1</td><td class="w">10</td><td class="sep">4</td><td>4</td><td>9</td><td>12/17</td><td class="sep">8</td><td>6/8</td><td>15.4時間</td></tr>
+<tr><th>WITHDOM Group様</th><td>5月<small>7ヶ月目</small></td><td>5</td><td>2</td><td class="w">3</td><td class="sep">1</td><td>14</td><td>21</td><td>15/36</td><td class="sep">33</td><td>63.6%</td><td>4.6時間</td></tr>
+<tr><th>河原工務店様</th><td>7月<small>5ヶ月目</small></td><td>5</td><td>1</td><td class="w">4</td><td class="sep">2</td><td>0</td><td>2</td><td>4/4</td><td class="sep">4</td><td>0/4</td><td>4.3時間</td></tr>
+<tr><th>キノシタ様</th><td>5月<small>7ヶ月目</small></td><td>4</td><td>0</td><td class="w">4</td><td class="sep">0</td><td>0</td><td>5</td><td>1/5</td><td class="sep">4</td><td>4/4</td><td>52.6時間</td></tr>
+<tr><th>久留米建設様</th><td>4月<small>8ヶ月目</small></td><td>4</td><td>1</td><td class="w">3</td><td class="sep">0</td><td>0</td><td>5</td><td>2/5</td><td class="sep">4</td><td>0/4</td><td>13.8時間</td></tr>
+<tr><th>健康住宅様</th><td>9月<small>3ヶ月目</small></td><td>4</td><td>0</td><td class="w">4</td><td class="sep">0</td><td>0</td><td>2</td><td>0/2</td><td class="sep">3</td><td>1/3</td><td>314.0時間</td></tr>
+<tr><th>竹村工務店様</th><td>5月<small>7ヶ月目</small></td><td>3</td><td>1</td><td class="w">2</td><td class="sep">2</td><td>4</td><td>3</td><td>0/9</td><td class="sep">1</td><td>1/1</td><td>2.6時間</td></tr>
+<tr><th>ダイケンアーキテクツ様</th><td>5月<small>7ヶ月目</small></td><td>3</td><td>0</td><td class="w">3</td><td class="sep">2</td><td>0</td><td>11</td><td>10/13</td><td class="sep">5</td><td>4/5</td><td>13.2時間</td></tr>
+<tr><th>坂本建設工業様</th><td>2月<small>10ヶ月目</small></td><td>3</td><td>1</td><td class="w">2</td><td class="sep">0</td><td>0</td><td>3</td><td>3/3</td><td class="sep">1</td><td>0/1</td><td>263.5時間</td></tr>
+<tr><th>建匠様</th><td>6月<small>6ヶ月目</small></td><td>2</td><td>1</td><td class="w">1</td><td class="sep">0</td><td>0</td><td>1</td><td>0/1</td><td class="sep">3</td><td>1/3</td><td>66.7時間</td></tr>
+<tr><th>むつみワールド様</th><td>8月<small>4ヶ月目</small></td><td>2</td><td>0</td><td class="w">2</td><td class="sep">0</td><td>0</td><td>2</td><td>0/2</td><td class="sep">3</td><td>2/3</td><td>4.6時間</td></tr>
+<tr><th>永大ハウスビルド様</th><td>7月<small>5ヶ月目</small></td><td>2</td><td>0</td><td class="w">2</td><td class="sep">0</td><td>0</td><td>0</td><td>—</td><td class="sep">0</td><td>—</td><td>124.1時間</td></tr>
+<tr><th>LIFE X UTSUNOMIYA様</th><td>9月<small>3ヶ月目</small></td><td>2</td><td>0</td><td class="w">2</td><td class="sep">0</td><td>0</td><td>0</td><td>—</td><td class="sep">1</td><td>0/1</td><td>更新なし</td></tr>
+<tr><th>アイコン様</th><td>—</td><td>2</td><td>0</td><td class="w">2</td><td class="sep">0</td><td>0</td><td>1</td><td>0/1</td><td class="sep">2</td><td>1/2</td><td>282.6時間</td></tr>
+<tr><th>アパックスホーム様</th><td>9月<small>3ヶ月目</small></td><td>1</td><td>0</td><td class="w">1</td><td class="sep">0</td><td>2</td><td>2</td><td>0/4</td><td class="sep">6</td><td>5/6</td><td>42.2時間</td></tr>
+<tr><th>シリウス様</th><td>7月<small>5ヶ月目</small></td><td>1</td><td>0</td><td class="w">1</td><td class="sep">0</td><td>0</td><td>0</td><td>—</td><td class="sep">0</td><td>—</td><td>854.2時間</td></tr>
+<tr><th>LIFE X KORIYAMA様</th><td>10月<small>2ヶ月目</small></td><td>1</td><td>0</td><td class="w">1</td><td class="sep">0</td><td>0</td><td>1</td><td>1/1</td><td class="sep">2</td><td>2/2</td><td>0.8時間</td></tr>
+<tr class="mute"><th>YUNO HOME様</th><td>5月<small>7ヶ月目</small></td><td>—</td><td>3</td><td>—</td><td class="sep">1</td><td>1</td><td>6</td><td>8/8</td><td class="sep">6</td><td>2/6</td><td>27.8時間</td></tr>
+<tr class="mute"><th>いえプロ不動産様</th><td>2月<small>10ヶ月目</small></td><td>—</td><td>0</td><td>—</td><td class="sep">1</td><td>3</td><td>22</td><td>25/26</td><td class="sep">1</td><td>0/1</td><td>5.7時間</td></tr>
+<tr class="mute"><th>南日本ハウス様</th><td>7月<small>5ヶ月目</small></td><td>—</td><td>0</td><td>—</td><td class="sep">0</td><td>1</td><td>3</td><td>3/4</td><td class="sep">1</td><td>1/1</td><td>83.0時間</td></tr>
+<tr class="mute"><th>フラワーホーム様</th><td>4月<small>8ヶ月目</small></td><td>—</td><td>0</td><td>—</td><td class="sep">0</td><td>0</td><td>0</td><td>—</td><td class="sep">1</td><td>0/1</td><td>933.9時間</td></tr>
+</tbody>
+<tfoot><tr><th>全体</th><td></td><td>55</td><td>11</td><td>44</td><td class="sep">13</td><td>29</td><td>99</td><td>84/141</td><td class="sep">89</td><td>57.3%</td><td></td></tr></tfoot>
+</table></div>
+<p class="note">稼働開始月は2026年（11月を何ヶ月目かで併記）。「差」は目標から10/1以降の契約を引いた数。契約は、ステータスが契約に変わった日で数えています（集計対象のお客様を1人1件。変更前が契約のままの入れ直しは数えない）。11月登録・通話接続は11/1〜30に登録したお客様（取得時点）で、10人未満の会社は人数で書いています。「面談以降で30日以上動きなし」は、面談・土地/ローン・内定にいる方のうち、最後の動きから30日以上たっている人数（同じ段階の入れ直しも「動き」に数えています）。「最初の更新まで」は割り当て9/17以降のお客様で、割り当てから加盟店様が最初にステータスを手で変えるまでの時間です。測っているのは入力の速さで、電話した時刻ではありません。灰色の4社は12月末の目標の保存がない会社で、全体の数には含めています。</p>
+
+<h2><span class="no">3</span>全社の観察・分析・判断</h2>
+<p class="lead">前回は「内定14人と土地/ローン30人を止めているのは、同じ土地とお金」と置き、内定の行き先を伺う・土地候補を送る、の2つを決めました。3日間で起きたことから、詰まりの本体を「内定のあと、段取りの日付が入っていないこと」と言い切ります。</p>
+
+<div class="oad">
+  <h3><span class="k">1</span>54日目の内定が契約になった。内定の長さより、次の段取りがあるかで決まる</h3>
+  <div class="fig">
+    <div class="b">11/27〜29の<br>内定から契約へ<b>1人</b></div>
+    <div class="b">10/1以降、内定から契約まで<br>かかった日数<b>4〜54日</b></div>
+    <div class="b w">いまの内定のうち<br>25日を超えている方<b>9/13人</b></div>
+  </div>
+  <dl>
+    <dt>観察</dt><dd>11/29にYUNO HOME様の自社のお客様が、内定から54日で契約になりました。10/1以降に内定から契約へ進んだ6人を並べると、日数は4日・4日・13日・26日・54日（もう1人は内定日が新システム切替前で分からず）。いまの内定13人は、5日〜166日です。前回「10/14人が25日超」でしたが、契約へ1人進み、9/13人になりました。</dd>
+    <dt>分析</dt><dd>内定が長いこと自体は「止まっている」の証拠になりません。54日かかっても契約になった方がいる一方で、166日の方もいる。差を分けるのは、土地の決済日・審査の結果日・設計の確定日など、次の段取りに日付が入っているかどうかだと読みます。営業目線で言えば、内定のお客様に必要なのは背中を押す一言より「次に何がいつ決まるか」をお客様と共有していることです。同席のYUNO HOME様は面談から内定以上が18人中9人（50%）と全社で抜けており、この54日間に何を置いていたかは、他社にそのまま使える材料です。</dd>
+    <dt class="r">反対の読み方</dt><dd class="r">自社のお客様は最初から建てる前提で来られるので、LIFEX経由のお客様には当てはまらないかもしれません。また竹村工務店様の内定1人は11/28に同じ段階で入れ直されたため、ポータル上の経過日数は1日に戻っています（実際は10/26からで34日）。経過日数は入力の仕方で動きます。</dd>
+    <dt class="j">判断（案）</dt><dd class="j">今日、YUNO HOME様に「内定から契約までの54日間、何を決め、どこに日付を置いていたか」を3分で伺う。あわせて内定13人について、11/27に伺った行き先と「次の段取りの日付」を1人1行の表にし、日付が空いている方を12/4までに埋める（徳田が表を作り、各加盟店様に記入いただく）。測るのは日付が入った人数と、内定から契約へ進んだ人数（11/30時点 内定13人・日付の表は今日から）。</dd>
+  </dl>
+</div>
+
+<div class="oad">
+  <h3><span class="k">2</span>「更新した」と「前に進んだ」は別。動いた数字の多くは入れ直し</h3>
+  <div class="fig">
+    <div class="b">面談以降で30日以上動きなし<br>11/26 → 11/29<b>93 → 84人</b></div>
+    <div class="b w">そのうち同じ段階の<br>入れ直しで減った分<b>約8人</b></div>
+    <div class="b w">11/23以降、土地/ローンから<br>内定へ進んだ方<b>0人</b></div>
+  </div>
+  <dl>
+    <dt>観察</dt><dd>「面談以降で30日以上動きなし」は93人から84人に減りました。このうち竹村工務店様の分が8人から0人になっていて、11/28に約20人のステータスを同じ段階のまま入れ直したことによるものです。同じ日に、土地探しからローン事前審査へ1人進み、1人は長期になりました。全社で見ると、土地/ローンから内定へ進んだ方は11/23以降も0人のままです。</dd>
+    <dt>分析</dt><dd>竹村工務店様の入れ直しは、手元のお客様を1人ずつ見直したという意味で前回の打ち手（画面を見ながらの更新）どおりの動きで、その中で土地→ローンへの前進と長期への整理が1人ずつ出ています。ただ、指標の側が入れ直しも「動き」と数えるため、このままだと在庫が前へ進んだように見えてしまいます。土地/ローンの29人のうち14人はWITHDOM Group様で、ここが動かない限り土地の在庫は減りません。</dd>
+    <dt class="r">反対の読み方</dt><dd class="r">入れ直しの中には、お客様と話して状況を確かめた結果「段階はそのまま」と判断した方も含まれるはずです。その場合、入れ直しは追客した記録として意味があります。</dd>
+    <dt class="j">判断（案）</dt><dd class="j">今日から、取り組みの効果は「段階が前へ変わった人数」で測る（入れ直しは数えない）と全社でそろえる。前回決めた「土地で止まっている方へ、土地候補＋入るプラン＋暮らしの1行」は明日12/1が締め。各社1人ずつ送った方の名前は出さず、送った人数だけ12/4のMTGで伺う。</dd>
+  </dl>
+</div>
+
+<div class="oad">
+  <h3><span class="k">3</span>自社の資料請求リストは「長い1通」では返ってこない</h3>
+  <div class="fig">
+    <div class="b">10/1以降、自社のお客様で<br>登録時点で内定・契約<b>7人</b></div>
+    <div class="b">割り当て済みの新規登録のうち<br>自社登録 11/1〜29<b>31人</b></div>
+    <div class="b w">アパックスホーム様の<br>資料請求リストへのメールの反響<b>0件</b></div>
+  </div>
+  <dl>
+    <dt>観察</dt><dd>今回の契約も、11/16の建匠様の契約も、自社のお客様です。10/1以降、登録した時点で内定・契約だった自社のお客様は7人います。一方、11/27のアパックスホーム様の定例では、手元の資料請求リスト（約380件）にメールを送ったものの、次につながった方はまだいないと伺いました。文面は1通で全部を伝えようとしていて長く、返信のハードルが高い形でした。</dd>
+    <dt>分析</dt><dd>自社のお客様は年内の契約に最も近い群ですが、各社のリストには、すでに建てた方・計画を止めた方も混ざっています。長い案内を全員に送るより、「1. 今も検討中　2. 来年以降　3. もう決めた」のように番号で返せる短いメールで、まず今も動いている方を見つけるほうが、反応が見えて次の電話先が決まります。1社で効いた形は、他社のリストにもそのまま使えます。</dd>
+    <dt class="r">反対の読み方</dt><dd class="r">年末の時期のメールは開かれにくく、文面を変えても反応が出ない可能性があります。件名の工夫が先に必要かもしれません。</dd>
+    <dt class="j">判断（案）</dt><dd class="j">徳田が「番号で返せる短いメール」のひな形（件名案つき）を12/2までに全社へお送りし、各社のリストに12/5までに送っていただく。前回の宿題「予算で止まっている注文住宅のお客様を各社3人ずつ洗い出す」（今日締め）と同じ相手から使ってよい。測るのは返信の数と、自社のお客様として新しく登録された人数（11/1〜29は31人）。</dd>
+  </dl>
+</div>
+
+<div class="oad">
+  <h3><span class="k">4</span>入口は11月の週25人前後で横ばい。12月中旬のLP切替をまたいで落とさない</h3>
+  <div class="fig">
+    <div class="b">割り当て済みの新規登録<br>11/1〜29（10月の同じ期間）<b>100人（160人）</b></div>
+    <div class="b">週別 11月の4週<br>（月曜始まり）<b>25・24・26・23人</b></div>
+    <div class="b">LPを見た方のうち<br>プラン一覧へ進む方<b>約1割</b></div>
+  </div>
+  <dl>
+    <dt>観察</dt><dd>割り当て済みの新規登録は、9月187人、10月160人、11月100人（いずれも1〜29日）。週で見ると11月は4週続けて23〜26人で、10月前半の週40人台からは下がったまま横ばいです。12月中旬にLPと公式ホームページのリニューアルがあり、12月から広告の進め方を変える会社も出ています。11/27の広告MTGでは、LPからプラン一覧へ進む方が約1割にとどまること、LPの電話番号が携帯のままになっていたこと、終わったイベントが載ったままだったことが分かり、その日のうちに直されました。</dd>
+    <dt>分析</dt><dd>入口の量は年内の契約にはほぼ効きませんが、1/15のWebセミナーまでの面談の数を決めます。リニューアルで見た目が変わる時期は、イベントの掲載や電話番号・予約先の住所といった受け皿の設定が抜けやすく、広告を続けていても予約の手前で落とします。前回の広告MTGでも予約先の住所が入っていない会社がありました。費用をかけずに直せる所なので、切替の前後で全社一度に確かめるべきです。</dd>
+    <dt class="j">判断（案）</dt><dd class="j">前回決めた「LPの受け皿を12/4までに全社確認」に、電話番号（フリーダイヤルか固定）・終了イベントの非公開・12月イベントの掲載・予約先の住所の4点をそろえて確認する（時位さん・各加盟店様）。リニューアル後にもう一度同じ4点を確かめる日を今日決める。</dd>
+  </dl>
+</div>
+
+<h2><span class="no">4</span>取り組み：前回（11/27）の打ち手は、いまどこまで</h2>
+<p class="lead">今日時点で分かっている事実だけを書いています。<span class="tag2 t-chg">変更</span>は今回の判断で中身を足すもの。</p>
+<div class="tw"><table class="act"><thead><tr><th>#</th><th>前回決めた打ち手</th><th>誰が</th><th>期限</th><th>今日時点</th></tr></thead><tbody>
+<tr><td class="no">1</td><td><span class="tag2 t-chg">変更</span><b>内定14人のうち、残り12人の行き先を伺う</b></td><td class="wh">各加盟店様</td><td class="dt">11/27</td><td>11/29にYUNO HOME様の1人が契約、内定は13人に。伺った行き先に「次の段取りの日付」を足して1人1行の表にする（3章の1）</td></tr>
+<tr><td class="no">2</td><td><b>「土地待ち」「資金待ち」の方全員に、次の一手の日付を入れる</b></td><td class="wh">各加盟店様・徳田</td><td class="dt">12/4</td><td>期限前。上の表で日付が空いている方から埋める</td></tr>
+<tr><td class="no">3</td><td><b>内定のまま30日以上の方の打合せに同席する</b></td><td class="wh">徳田</td><td class="dt">〜12/12</td><td>対象は内定13人のうち30日以上の9人</td></tr>
+<tr><td class="no">4</td><td><b>研修「土地を決めにかかる」（全社必須・実践ロープレ）</b></td><td class="wh">全社</td><td class="dt">11/27 16:00</td><td>研修の宿題（各社1人に送付）は12/1締め</td></tr>
+<tr><td class="no">5</td><td><span class="tag2 t-chg">変更</span><b>土地で止まっている方を各社1人選び、「土地候補＋入るプラン＋暮らしの1行」を送る</b></td><td class="wh">各加盟店様</td><td class="dt">12/1</td><td>11/27〜29に土地探しからローン事前審査へ1人（竹村工務店様）、内定へは0人。効果は「段階が前へ変わった人数」で測る（3章の2）</td></tr>
+<tr><td class="no">6</td><td><b>面談の終わりに「土地の予算」と「次回の日付」を置く</b></td><td class="wh">各加盟店様</td><td class="dt">11/27から</td><td>10月登録の面談→内定以上は50人中7人（14%）で前回と同じ</td></tr>
+<tr><td class="no">7</td><td><b>動いている方の2回目の面談日を取る（10月登録の方から先に）</b></td><td class="wh">各加盟店様</td><td class="dt">11/28〜12/6</td><td>11/27〜29に面談へ進んだ方3人、予約へ進んだ方3人</td></tr>
+<tr><td class="no">8</td><td><span class="tag2 t-chg">変更</span><b>予算で止まっている注文住宅のお客様を各社3人ずつ洗い出す</b></td><td class="wh">各加盟店様・徳田</td><td class="dt">11/30</td><td>今日締め。番号で返せる短いメールの送り先にも使う（3章の3）</td></tr>
+<tr><td class="no">9</td><td><span class="tag2 t-chg">変更</span><b>12月の広告方針の一覧と、LPの受け皿の全社確認</b></td><td class="wh">時位さん・各加盟店様</td><td class="dt">11/30・12/4</td><td>アパックスホーム様は12月以降の進め方をご判断済み。電話番号・終了イベントはその日に修正。確認項目を4点にそろえる（3章の4）</td></tr>
+</tbody></table></div>
+
+<h3 style="font-size:15px;color:var(--navy);margin:26px 0 10px">前回の宿題</h3>
+<div class="tw"><table class="act"><thead><tr><th>担当</th><th>宿題</th><th>今日の報告</th></tr></thead><tbody>
+<tr><td class="wh">時位さん</td><td>資料請求フォームの検証結果・施工エリア欄の要否</td><td>入力を減らした版がまだ少し上回るが差は縮小、検証を続行（11/27時点）。施工エリア欄の要否はご報告をお願いします</td></tr>
+<tr><td class="wh">藤本さん・森山さん</td><td>年内の契約に向けた特典</td><td>ご報告をお願いします</td></tr>
+<tr><td class="wh">古西さん</td><td>システムの自動化／会員登録24時間のポップアップのデータ</td><td>ご報告をお願いします</td></tr>
+</tbody></table></div>
+
+<h2><span class="no">5</span>加盟店様別の観察・分析・判断（11/27の個別MTGから）</h2>
+
+<div class="oad">
+  <h3><span class="k">アパックスホーム様</span>入口から面談までは速い。面談のあとの「深掘り」で年内の1組を取りにいく</h3>
+  <dl>
+    <dt>詰まり</dt><dd>面談→内定</dd>
+    <dt>観察</dt><dd>11月は6人登録、5人と通話、4人がアポ、3人と面談。11/29にも予約の方1人が面談へ進みました。面談まで進んだ方は通算5人、内定以上は0人で、土地/ローンに2人います。面談以降で30日以上動きのない方は0人です。11/27の定例では、年内に決めたいという面談済のお客様1組が他社2社と比較中で、他社の提案は11/28と12月上旬と伺いました。11/23に予定していた面談2件は、お客様の体調不良で延期になっています。自社のセミナーは予約が入らず、12/12・13に改めて開催します。LPは電話番号をフリーダイヤルに変え、終わったイベントを非公開にしました。</dd>
+    <dt>分析</dt><dd>通話・アポ・面談の割合は高く、手元のお客様も止まっていません。勝負は年内に決めたいという1組で、比較相手がいる場面で期限つきの値引きに頼ると、相手も値引きで返して条件の比べ合いになります。それより、お客様が建てたい理由（今の住まいの寒さ、使いにくいキッチン）を「どの場面で、誰が困っているか」まで聞き直し、LIFE Xで何が解決するかを示すほうが、他社が同じ条件を出しても崩れにくい。延期の2件は、体調が戻った頃合いで日付を取り直せば在庫として残ります。</dd>
+    <dt class="r">反対の読み方</dt><dd class="r">お客様が年内を急ぐ理由によっては、条件面の一押しが最後に効く場面もあります。その場合でも、外構などは「最低限ここまで」を先に示し、後から足せる形で出すほうが安全です。</dd>
+    <dt class="j">判断（案）</dt><dd class="j">年内希望の1組は、他社の提案が出そろう12月上旬までに、困りごとを具体の場面で聞き直す打合せを入れていただく。資料請求リストは3章の3の短いメールで年内にもう一度送る（12/5まで）。12/23の訪問では初回相談のロープレを行い、面談→内定の型をそろえる（徳田）。</dd>
+  </dl>
+</div>
+
+<h2><span class="no">6</span>徳田からの提案3つ（今日決めたいこと）</h2>
+<div class="dec">
+  <div class="it"><div class="n">1</div><div><div class="q">内定13人を1人1行の表にし、「次の段取りの日付」が空いている方を12/4までに埋める</div><p>今日、YUNO HOME様に54日の内定を契約にした進め方を3分で伺い、表の項目（何が・いつ決まるか）に使います。<br><b>懸念：</b>同席の場で会社ごとのお客様の状況を伺う形になります。表は社内用に徳田が預かり、会議の場では日付が入った人数だけを確認します。</p></div></div>
+  <div class="it"><div class="n">2</div><div><div class="q">取り組みの効果は「段階が前へ変わった人数」で測る（同じ段階の入れ直しは数えない）</div><p>12/4のMTGから、土地/ローン→内定、内定→契約、面談→土地/内定の3つを毎回出します。<br><b>懸念：</b>入れ直しをした会社が「やったことが数字に出ない」と感じるおそれがあります。入れ直しは追客の記録として別に伝え、責める材料にはしません。</p></div></div>
+  <div class="it"><div class="n">3</div><div><div class="q">自社の資料請求リストへ、番号で返せる短いメールを12/5までに全社で送る</div><p>ひな形と件名案は徳田が12/2までにお送りします。<br><b>懸念：</b>年末でリストの整理に手が回らない会社もあります。送れない会社は、まず「予算で止まっている3人」だけに送る形で構いません。</p></div></div>
+</div>
+
+<h2><span class="no">7</span>今週の動き（11/30〜12/6）</h2>
+<div class="cal">
+  <div class="wk on"><h4>11/30（月）</h4><ul><li>本MTG：提案1〜3を決める</li><li>予算で止まっているお客様の洗い出し 締め</li><li>12月の広告方針の一覧</li></ul></div>
+  <div class="wk"><h4>12/1（火）</h4><ul><li>研修の宿題：土地で止まっている方への送付 締め（各社1人）</li></ul></div>
+  <div class="wk"><h4>12/2（水）</h4><ul><li>番号で返せる短いメールのひな形を配布（徳田）</li></ul></div>
+  <div class="wk"><h4>12/4（金）</h4><ul><li>内定の表：次の段取りの日付を埋める</li><li>LPの受け皿4点 全社確認</li><li>MTGで「段階が前へ変わった人数」を報告</li></ul></div>
+  <div class="wk"><h4>12/5（土）</h4><ul><li>自社リストへ短いメール送信 締め</li></ul></div>
+  <div class="wk"><h4>12/6（日）</h4><ul><li>動いている方の2回目の面談日 取り切り</li></ul></div>
+</div>
+
+<h2 style="font-size:15px">出典</h2>
+<ul class="src">
+<li>契約11件（10月7件・11月4件）・内定から契約6件と日数・土地/ローンから内定1人・11/27〜29のステータスの動き：LIFE X加盟店ポータル 本部用データ（2026/11/30 06:44取得）の変更記録（changes.json）。ステータスがその段階に変わった日（日本時間）で数え、集計対象のお客様を1人1件。変更前が同じ段階のものは除く</li>
+<li>内定13人・土地/ローン29人・面談済99人・30日以上動きなし84/141人・内定の経過日数・登録時期ごとの面談→内定以上・会社別の面談→内定以上・割り当て済みの新規登録（各月1〜29日・週別）・最初の更新までの時間：同データの深掘り集計 deep.md（基準 11/29 20:31）</li>
+<li>11月の登録・通話接続、前回MTG以降の登録11人・新規登録16人（未割当3人）：同データの要約 digest.md（期間 11/1〜11/30、11/27〜11/30）</li>
+<li>11/26時点の内定14人・30日以上動きなし93人：前回資料 mtg-agenda/20261127.html</li>
+<li>今のペースの着地15〜18件：残り32日（11/30〜12/31）に、11月のペース（29日で4件）を当てると約4件で計15件、10月のペース（31日で7件）を当てると約7件で計18件。必要なペース：21件÷32日×7＝1週あたり約4.6件</li>
+<li>12月末の目標（合計55件）：12月末KPI設定シートの一覧（前回資料 mtg-agenda/20261123.html の値）。本部の目標32件：2026/10/12 佐古顧問と決定</li>
+<li>稼働開始月：加盟店リスト シート1「加盟月（稼働開始月）」（mtg-agenda/20261116.html に転記した値）</li>
+<li>アパックスホーム様の面談済のお客様・延期の2件・セミナー再開催・資料請求リストへのメール・12/23訪問・Webセミナーの案内：Geminiメモ・文字起こし「アパックスホーム様定例MTG - 2026/11/27 10:59」</li>
+<li>LP・公式ホームページのリニューアル時期、フォーム検証の状況、プラン一覧へ進む割合、電話番号・終了イベントの修正、12月以降の広告の進め方：Geminiメモ・文字起こし「アパックス様広告マーケティングMTG - 2026/11/27 12:55」</li>
+<li>前回の打ち手・宿題：前回資料 mtg-agenda/20261127.html・20261127-point.html</li>
+</ul>
+</div></body></html>
