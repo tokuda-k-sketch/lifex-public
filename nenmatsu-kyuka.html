@@ -99,7 +99,8 @@ const DEFAULTS = [
   {no:"005", name:"トーモク", status:"ok", from:"2026-12-29", start:"2027-01-07", teikyu:"水",
     memo:"11/30 小田島様LINE WORKS：宇都宮店（L&D事業部）は12/29〜1/6休み。仕事始め1/7は最終日の翌日として置いた", rev:"1130b"},
   {no:"006", name:"華楽舎（旧スピークス）", teikyu:"水"},
-  {no:"007", name:"シリウス", teikyu:"火・水"},
+  {no:"007", name:"シリウス", status:"ok", from:"2026-12-29", start:"2027-01-05", teikyu:"火・水",
+    memo:"吉田様LINE WORKS：休み初日12/29・仕事始め1/5", rev:"1130d"},
   {no:"008", name:"竹村工務店", status:"ok", from:"2026-12-29", start:"2027-01-06", teikyu:"なし（年末年始・お盆・GWのみ）",
     memo:"11/27 知花様LINE WORKS：「12/29(火)、1/6(水)」（休み初日・仕事始めの順と読んだ）", rev:"1127d"},
   {no:"009", name:"中央建設（4店）", status:"ok", from:"2026-12-29", start:"2027-01-08", teikyu:"水・木",
@@ -166,7 +167,7 @@ function save(){
 
 function renderHead(){
   document.getElementById("asof").textContent =
-    `表示期間 ${fmt(RANGE_FROM)}〜${fmt(RANGE_TO)}` + (updated ? `　最終更新 ${updated}` : "　初期値は11/30 7:50時点");
+    `表示期間 ${fmt(RANGE_FROM)}〜${fmt(RANGE_TO)}` + (updated ? `　最終更新 ${updated}` : "　初期値は11/30 7:55時点");
   const ks = rows.filter(r=>r.no!=="本部");
   const n = {ok:0,tentative:0,"":0}; ks.forEach(r=>n[r.status||""]++);
   document.getElementById("summary").innerHTML =
